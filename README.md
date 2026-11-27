@@ -199,39 +199,7 @@ I leverage AI tools as part of my engineering environment to accelerate developm
 
 <div align="center">
 
-## 06 — GITHUB PERFORMANCE
-
-### BUILDING IN PUBLIC. IMPROVING THROUGH EXECUTION.
-
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api?username=DiusMontenegro&show_icons=true&hide_border=true&bg_color=000000&title_color=C5D0E0&text_color=FFFFFF&icon_color=8FA7C9&ring_color=49658F" height="170" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DiusMontenegro&layout=compact&hide_border=true&bg_color=000000&title_color=C5D0E0&text_color=FFFFFF" height="170" />
-
-<br/><br/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=DiusMontenegro&bg_color=000000&color=C5D0E0&line=49658F&point=FFFFFF&area=true&area_color=172B4D&hide_border=true&custom_title=CONTRIBUTION%20ACTIVITY" />
-
-</div>
-
----
-
-<div align="center">
-
-## 07 — CONTRIBUTION SNAKE
-
-### EVERY CONTRIBUTION TELLS A STORY.
-
-<img src="https://raw.githubusercontent.com/DiusMontenegro/DiusMontenegro/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation" />
-
-</div>
-
----
-
-<div align="center">
-
-## 08 — LET'S CONNECT
+## 06 — LET'S CONNECT
 
 ### BUILDING SOMETHING AMBITIOUS?
 
