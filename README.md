@@ -70,6 +70,21 @@ I combine structured engineering practices with AI-powered development to turn i
 `SAAS` · `AGENTIC AI` · `AI SYSTEMS` · `AUTOMATION` · `PRODUCT ENGINEERING` · `SCALABLE APPLICATIONS`
 
 ---
+### CONTRIBUTION ACTIVITY
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiusMontenegro/DiusMontenegro/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiusMontenegro/DiusMontenegro/output/github-contribution-grid-snake.svg"/>
+  <img width="100%" alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/DiusMontenegro/DiusMontenegro/output/github-contribution-grid-snake.svg"/>
+</picture>
+
+<sub>CONSISTENT PROGRESS. CONTINUOUS ENGINEERING.</sub>
+
+</div>
+
+---
 
 ### LET'S CONNECT
 
